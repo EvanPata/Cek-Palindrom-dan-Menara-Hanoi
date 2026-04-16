@@ -11,4 +11,9 @@ Program Cek Palindrom bertujuan untuk menentukan apakah suatu string termasuk pa
 
 ## Struktur File
 - README.md
-- 
+- 11_Cek Palindrom.dev
+- 11_Cek Palindrom.exe
+- 11_Cek Palindrom.layout
+- 12_Menara Hanoi.dev
+- 12_Menara Hanoi.exe
+- 12_Menara Hanoi.layout
